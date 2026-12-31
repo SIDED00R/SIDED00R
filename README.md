@@ -13,13 +13,14 @@
 
 ## About Me
 
-- Kornukopia AI 백엔드/ML 개발 (2026.04 - 현재)
+- 와치텍 AI 엔지니어 (2026.11 - 현재)
+- Kornukopia AI 백엔드/ML 개발 인턴 (2026.04 - 2026.10)
 - 경희대학교 응용수학과 학사, 컴퓨터공학과 복수전공 (2019.03 - 2025.02)
-- GPA 4.34/4.5 (전공 4.38/4.5), 차석 졸업, 학장상 수상
+- GPA 4.11/4.3, 차석 졸업, 학장상 수상
 - 디지털 하나로(하나은행) 데이터 전문가 과정 최우수 수료(대상)
 
 ## Core Strengths
-- 데이터 파이프라인 설계 및 대규모 데이터 처리 (`Hadoop`, `Spark`)
+- 실시간 및 배치 데이터 파이프라인 설계와 대규모 데이터 처리 (`Kafka`, `ClickHouse`, `Hadoop`, `Spark`)
 - 개인화 추천 및 검색 시스템 설계 (`SentenceTransformer`, `FAISS`, `CrossEncoder`)
 - 금융/시계열 기반 ML 모델링 (`GNN`, `Temporal GNN`, `GMM`, `MCMC`)
 - 클라우드 배포와 비용 의식적 운영 (`GCP`, `Docker`, `GitHub Actions CI/CD`)
@@ -30,13 +31,14 @@
 
 | Period | Company | Role |
 | --- | --- | --- |
-| 2026.04 - 현재 | Kornukopia AI | 백엔드/ML 개발 |
+| 2026.11 - 현재 | 와치텍 | AI 엔지니어, 사내 업무지원 포털의 데이터 수집 파이프라인과 AI 기능 개발 |
+| 2026.04 - 2026.10 | Kornukopia AI | 백엔드/ML 개발 인턴 |
 
 ## Major Projects
 
 | Year | Project | What I Did |
 | --- | --- | --- |
-| 2026 | ML 퀀트 자동매매 시스템 | 실시간 시세 수집부터 전략 검증, 모의 매매, GCP 운영까지 전 구간 단독 구축 |
+| 2026 | ML 퀀트 자동매매 시스템 | Kafka와 ClickHouse 기반 실시간 시세 수집부터 전략 검증, 모의 매매, GCP 운영까지 전 구간 단독 구축 |
 | 2026 | AI 알고리즘 풀이 리뷰 & 문제 추천 서비스 | LLM 코드 리뷰와 취약 유형 기반 문제 추천 서비스를 기획부터 Cloud Run 배포까지 단독 개발 |
 | 2026 | 장중 외국인 수급 모니터링 & 예측 시스템 | MoE와 시간대별 앙상블 설계, 학습과 예측을 분리한 GCP 파이프라인 구축 |
 | 2026 | 텔레그램 채널 센티먼트 지수 (Bull & Bear) | 79개 채널 수집과 LLM 분석으로 일별 시장 심리 지수 산출, 통계 검정으로 지표 선별 |
@@ -77,6 +79,12 @@
 
 ### Data / Backend / Cloud
 <p align="left">
+  <a href="https://kafka.apache.org/" target="_blank"><img src="https://img.shields.io/badge/Apache%20Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white"/></a>
+  <a href="https://clickhouse.com/" target="_blank"><img src="https://img.shields.io/badge/ClickHouse-FFCC01?style=flat-square&logo=clickhouse&logoColor=black"/></a>
+  <a href="https://www.postgresql.org/" target="_blank"><img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/></a>
+  <a href="https://qdrant.tech/" target="_blank"><img src="https://img.shields.io/badge/Qdrant-DC244C?style=flat-square&logo=qdrant&logoColor=white"/></a>
+  <a href="https://kubernetes.io/" target="_blank"><img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white"/></a>
+  <a href="https://fastapi.tiangolo.com/" target="_blank"><img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/></a>
   <a href="https://hadoop.apache.org/" target="_blank"><img src="https://img.shields.io/badge/Hadoop-66CCFF?style=flat-square&logo=apachehadoop&logoColor=black"/></a>
   <a href="https://spark.apache.org/" target="_blank"><img src="https://img.shields.io/badge/Apache%20Spark-E25A1C?style=flat-square&logo=apachespark&logoColor=white"/></a>
   <a href="https://www.djangoproject.com/" target="_blank"><img src="https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white"/></a>
